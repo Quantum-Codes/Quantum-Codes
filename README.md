@@ -1,7 +1,7 @@
 <div align="center">
   <h1>👋 Hi, I'm Ankit Sinha (@Quantum-Codes)</h1>
   <p><strong>I build backend systems and applied-AI tools.</strong></p>
-  <p><i>Streaming data pipelines, RAG, backends, and agentic systems — using AI where it helps and owning the hard decisions myself.</i></p>
+  <p><i>Mostly streaming data pipelines, search over documents, and AI agents whose work gets checked by ordinary code.</i></p>
 
   <p>
     <a href="https://quantum-codes.github.io/">Portfolio</a> •
@@ -12,8 +12,6 @@
   <p>
     <img src="https://komarev.com/ghpvc/?username=quantum-codes&label=Profile%20views&color=0e75b6&style=flat" alt="quantum-codes">
   </p>
-  
-  <!--<h3>🚀 Actively looking for Summer 2027 Internships</h3>-->
 </div>
 
 ---
@@ -21,9 +19,10 @@
 ### 🎓 About Me
 
 - 🏫 **Education:** 3rd year B.Tech in Computer Science & Engineering at **IIT Tirupati** (Class of 2028). CGPA: 8.93/10
-- 💻 **Shipping since before college:** I taught myself to program and built [**ScraGet**](#), a Python package with **100,000+ installs**.
-- 🏆 **Leadership:** Deputy Head of Coding Club (Digital Wizards) & GDG on Campus at IIT Tirupati. Core Member of Sigma Squad (AI/ML Club).
-- ⚙️ **Focus:** Backend systems × Applied AI.
+- 💻 **Started with Scratch:** I taught myself to program as a kid and published [**ScraGet**](https://github.com/Quantum-Codes/ScraGet), a Python package with **100,000+ installs**.
+- 🏆 **Latest:** Led a team of 5 to 4th place on the Ethereum Foundation problem at Inter IIT Tech Meet 15.0 with [**Kibo**](https://github.com/Quantum-Codes/Ethereum-InterIIT-15).
+- 👥 **On campus:** Mentor of the coding club (Digital Wizards), previously its Deputy Head.
+- ⚙️ **Focus:** Backend systems and applied AI.
 
 <br/>
 
@@ -37,27 +36,29 @@
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </div>
 
 <p align="center">
-  <strong>Applied AI:</strong> RAG, LLM, Ollama, ChromaDB, Multi-agent orchestration<br/>
-  <strong>Systems:</strong> Kafka, Debezium, Pathway, FastAPI, Flask, Docker.
+  <strong>Applied AI:</strong> RAG, ChromaDB, llama.cpp, Ollama, AI coding agents, LLM benchmarking<br/>
+  <strong>Data:</strong> Debezium, Pathway, MySQL, BeautifulSoup
 </p>
 
 ---
 
 ### 🚀 Selected Work
 
-| Project | Description | Role / Result |
+| Project | What it does | My role and result |
 | :--- | :--- | :--- |
-| **Vigil360** | Real-time KYC & fraud-detection pipeline using agentic streaming systems (Kafka, Debezium, Pathway, PostgreSQL). Cuts KYC processing from days to minutes. | **Integration engineer for the ETL pipeline**. 5th of 23 IITs at Inter IIT Tech Meet 14.0 |
-| **AttorneysInRAGs** | Legal-compliance analysis using RAG. Scores Terms-of-Service documents using hybrid keyword/similarity retrieval and local LLMs. | **Team lead**. 1st place at Code for Society, IIT Tirupati |
-| **ScraGet** | Python wrapper for the Scratch APIs abstracting REST APIs into a clean Pythonic interface. | **Solo build**. 100,000+ installs lifetime. |
-| **JoSAA Data Pipeline** | Scraping and parsing pipeline for official JoSAA reports. Processed 110k+ rows, used by 6k+ students. | **Solo build**. 66k+ impressions. |
+| [**Kibo**](https://github.com/Quantum-Codes/Ethereum-InterIIT-15) | Local-first AI assistant for Ethereum wallets. A model plans the steps, ordinary code checks them, and only your own wallet can sign. | **Team lead.** Co-designed the pipeline and led benchmarking and red-teaming. 4th on the Ethereum Foundation problem, Inter IIT Tech Meet 15.0. |
+| [**Vigil360**](https://github.com/Quantum-Codes/Pathway-InterIIT-14) | Live KYC and fraud monitoring with Kafka, Debezium, Pathway and PostgreSQL. Cut KYC form processing from 2 days to about 3 minutes. | **Pipeline architecture and integration**, team of 7. Tied 5th on the Pathway problem, Inter IIT Tech Meet 14.0. |
+| [**AttorneysInRAGs**](https://github.com/Quantum-Codes/AttorneysInRAGs) | Scores Terms of Service documents against 111 legal rules, using keyword and AI filters, embedding search and a local Mistral model. | **Team lead**, built the whole backend. 1st at Code for Society, IIT Tirupati. |
+| [**ScraGet**](https://github.com/Quantum-Codes/ScraGet) | Python wrapper covering 17 endpoints across two Scratch APIs. No longer maintained. | **Solo.** 100,000+ installs over its lifetime. |
+| [**JoSAA dataset**](https://github.com/Quantum-Codes/JoSAA_2024) | Turns official college admissions PDFs and web pages into 110k rows students can filter. | **Solo.** 72,000+ views and 440+ shares on Reddit. |
+
+Also 2nd of 1,815 teams at the Pathway Hackathon, IIT Ropar. More projects and results are on [my portfolio](https://quantum-codes.github.io/).
 
 ---
 
@@ -80,7 +81,7 @@
   <a href="https://github.com/anuraghazra/github-readme-stats#top-languages-card">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-quantumcodes-projects.vercel.app/api/top-langs/?username=Quantum-codes&exclude_repo=github-readme-stats&layout=compact&theme=tokyonight">
-      <img src="https://github-readme-stats-quantumcodes-projects.vercel.app/api/top-langs/?username=Quantum-codes&layout=compact" alt="Top Languages">
+      <img src="https://github-readme-stats-quantumcodes-projects.vercel.app/api/top-langs/?username=Quantum-codes&exclude_repo=github-readme-stats&layout=compact" alt="Top Languages">
     </picture>
   </a>
 </div>
@@ -88,6 +89,6 @@
 ---
 
 <div align="center">
-  <h3>📫 Reach out for <!--Summer 2027 Internships or--> exciting projects: <a href="mailto:cs24b056@iittp.ac.in">cs24b056@iittp.ac.in</a></h3>
+  <h3>📫 Get in touch: <a href="mailto:cs24b056@iittp.ac.in">cs24b056@iittp.ac.in</a></h3>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" width="100%"/>
 </div>

@@ -53,7 +53,7 @@
 | Project | What it does | My role and result |
 | :--- | :--- | :--- |
 | [**Kibo**](https://github.com/Quantum-Codes/Ethereum-InterIIT-15) | Local-first AI assistant for Ethereum wallets. A model plans the steps, ordinary code checks them, and only your own wallet can sign. | **Team lead.** Co-designed the pipeline and led benchmarking and red-teaming. 4th on the Ethereum Foundation problem, Inter IIT Tech Meet 15.0. |
-| [**Vigil360**](https://github.com/Quantum-Codes/Pathway-InterIIT-14) | Live KYC and fraud monitoring with Kafka, Debezium, Pathway and PostgreSQL. Cut KYC form processing from 2 days to about 3 minutes. | **Pipeline architecture and integration**, team of 7. Tied 5th on the Pathway problem, Inter IIT Tech Meet 14.0. |
+| [**Vigil360**](https://github.com/Quantum-Codes/Pathway-InterIIT-14) | Live KYC and fraud monitoring with Kafka, Debezium, Pathway and PostgreSQL. Cut KYC form processing from 2 days to about 3 minutes. | **Pipeline architecture and integration**, team of 8. Tied 5th on the Pathway problem, Inter IIT Tech Meet 14.0. |
 | [**AttorneysInRAGs**](https://github.com/Quantum-Codes/AttorneysInRAGs) | Scores Terms of Service documents against 111 legal rules, using keyword and AI filters, embedding search and a local Mistral model. | **Team lead**, built the whole backend. 1st at Code for Society, IIT Tirupati. |
 | [**ScraGet**](https://github.com/Quantum-Codes/ScraGet) | Python wrapper covering 17 endpoints across two Scratch APIs. No longer maintained. | **Solo.** 100,000+ installs over its lifetime. |
 | [**JoSAA dataset**](https://github.com/Quantum-Codes/JoSAA_2024) | Turns official college admissions PDFs and web pages into 110k rows students can filter. | **Solo.** 72,000+ views and 440+ shares on Reddit. |

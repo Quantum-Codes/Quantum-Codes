@@ -18,7 +18,7 @@
 
 ### 🎓 About Me
 
-- 🏫 **Education:** 3rd year B.Tech in Computer Science & Engineering at **IIT Tirupati** (Class of 2028). CGPA: 8.93/10
+- 🏫 **Education:** 3rd year B.Tech in Computer Science & Engineering at **IIT Tirupati** (Class of 2028). CGPA: 9.00/10
 - 💻 **Started with Scratch:** I taught myself to program as a kid and published [**ScraGet**](https://github.com/Quantum-Codes/ScraGet), a Python package with **100,000+ installs**.
 - 🏆 **Latest:** Led a team of 5 to 4th place on the Ethereum Foundation problem at Inter IIT Tech Meet 15.0 with [**Kibo**](https://github.com/Quantum-Codes/Ethereum-InterIIT-15).
 - 👥 **On campus:** Mentor of the coding club (Digital Wizards), previously its Deputy Head.
